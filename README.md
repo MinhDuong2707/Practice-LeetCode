@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0268-missing-number](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/0268-missing-number/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
@@ -128,4 +129,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 <!---LeetCode Topics End-->
