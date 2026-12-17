@@ -13,9 +13,7 @@ class Solution {
                 sum-=x;
                 sumo+=x;
                 x--;
-                if(sumo+x==sum){
-                    return x;
-                }
+                if(sumo+x==sum) return x;
             }
             return -1;
         }
