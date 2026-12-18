@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0263-ugly-number](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/0268-missing-number/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/MinhDuong2707/Practice-LeetCode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
